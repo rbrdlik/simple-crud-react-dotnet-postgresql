@@ -1,0 +1,48 @@
+# ===== .NET =====
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userprefs
+*.dll.config
+*.pdb
+TestResults/
+*.nupkg
+.vs/
+
+# ===== Rider / JetBrains =====
+.idea/
+*.sln.iml
+
+# ===== VS Code =====
+.vscode/
+
+# ===== Secrets / local config =====
+appsettings.Development.json
+appsettings.Local.json
+*.env
+.env
+.env.*
+!.env.example
+
+# ===== React / Node =====
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs =====
+*.log
+logs/
